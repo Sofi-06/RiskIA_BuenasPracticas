@@ -1,0 +1,55 @@
+# Virtual environment
+.venv/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Editor/IDE
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Flask instance folder and SQLite DB
+instance/
+*.db
+
+# Environment variables / secrets
+.env
+env/
+venv/
+
+# Logs
+*.log
+
+# Build artifacts
+build/
+dist/
+
+# Byte-compiled / packaging
+*.egg-info/
+*.egg
+
+# Machine learning artifacts (large binaries) — use Git LFS if you want them tracked
+# Add specific model filenames you don't want in git, for example:
+# xgboost_model.pkl
+# scaler.pkl
+*.pkl
+*.joblib
+*.h5
+*.onnx
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Coverage
+htmlcov/
+.coverage
